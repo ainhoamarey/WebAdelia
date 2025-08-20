@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/distintas.css">
+    <link rel="stylesheet" href="..//ejemplos/icomoon/style.css">
+</head>
+<header id="dos">
+    <p id="text"> Tu opinion nos importa y tiene premio </p>
+    <p id="text"> accede a los formularios</p>
+        <h2>Estudio de mercado paras <span id="amarillo"> galletas de coco</span></h2>
+        <form action="../php/distintas1.php" method="post">
+        <p id="azul">¿Que golosina te gustaria consumir y por qué?</p>
+        <label id="check" for="galletas"><input type="checkbox" name="galletas" id="galletas" value="1">Galletas</label>
+        <label id="check" for="bombones"><input type="checkbox" name="bombones" id="bombones" value="1">Bombones</label>
+        <label id="check" for="snack"><input type="checkbox" name="snack" id="snack" value="1">Snack</label>
+        <p id="azul">¿Qué opina usted de las galletas como golosinas?</p>
+        <textarea name="opinion" id="opinion" cols="60" rows="10"></textarea>
+        <p id="azul">¿Qué sabor prefiere?</p>
+        <select name="sabor" id="sabor">
+        <option value="chocolate">chocolate</option>
+        <option value="coco">coco</option>
+        <option value="vainilla">vainilla</option>
+        </select>
+        <p id="azul"> ¿qué precio pondría si tuviera ingredientes de maxima calidad y ECO?</p>
+        <input type="range" min="0" max="6" step=“1”>
+        <p id="azul">¿Aceptaria ser catador de nuestras galletas</p>
+        <label id="check" for="si"><input type="radio" name="si_no" id="si" value="si">Sí</label>
+        <label id="check" for="no"><input type="radio" name="si_no" id="no" value="no">No</label>
+        <label for="correo">email<input type="email" name="email" id="email"  ></label>
+        <p id="azul"> ¿De que color le gustaria que fuese la caja?</p>
+        <input type="color">
+        <label id="check" for="enviar"><input type="submit" value="Enviar">
+    </form>
+</header>
+<body>
+    <div id="botones">
+        <a href="../index.html"><span class="icon-home"></span></a>
+        <button><a href="../index.html">INICIO</a></button>
+        <button id="galletas"><a href="galletas.html">GALLETAS DE COCO</a></button>
+        <button><a href="sobremi.html">SOBRE TI ...</a></button>
+    </div>
+</body>
+</html>l

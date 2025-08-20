@@ -1,0 +1,335 @@
+@font-face {
+    font-family: adelia;
+    src: url(adelia.ttf);
+}
+*{
+    padding: 0;
+    margin: 0;
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: solid;
+    width: 100%;
+    min-height: 100vh;
+    flex-direction: column;
+    padding: 20px;
+    box-sizing: border-box;
+}
+#uno{
+font-family: adelia;
+font-size: 400%;
+font-weight: 400%;
+
+}
+img{
+    width: 20%;
+    height: auto;
+}
+#botones{
+    margin-top: 2.5%;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    padding-left: 10%;
+    gap: 20px;
+}
+button{
+    background-color: rgba(255, 217, 0, 0.845);;
+    width: 40%;
+    height: 10vh;
+    justify-content: space-between;
+    font-size: 200%;
+}
+.icon-home{
+    color: black;
+    text-decoration: none;
+    font-size: 400%;
+}
+button a{
+    color: grey;
+    text-decoration: none;
+}
+#galletas{
+    background-color: gray;
+}
+button#galletas a{
+    color: rgba(255, 217, 0, 0.845);;
+}
+#amarillo{
+    color: rgba(255, 217, 0, 0.845);
+}
+#dos{
+    font-size: 120%;
+    padding: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+#dos h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+#azul{
+    color: rgb(0, 98, 255);
+
+}
+#tres{
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    min-height: 100vh;
+    border: solid;
+    padding: 0;
+    gap: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#tres > h2 {
+    font-size: 150%;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+}
+
+.columnas-container {
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+}
+#columna-izquierda{
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+#columna-centro{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#columna-derecha{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#texto-negro{
+    background-color: white;
+    color: white;
+    padding: 30px;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+#texto-negro h2 {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    margin: 0;
+}
+
+#imagen-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+#caja3{
+    margin-left: auto;
+}
+    #vertical{
+        writing-mode:vertical-rl;
+        transform: rotate(180deg);
+        font-size: 24px;
+        font-weight: bold;
+        text-align: center;
+        margin: 0;
+    }
+    label{
+        display: block;
+        margin-bottom: 15px;
+        padding: 8px 0;
+    }
+    
+    label[id="check"] {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 10px;
+    }
+    
+    label[id="check"] input {
+        margin: 0;
+    }
+    
+    form {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+    
+    input, select, textarea {
+        margin: 10px 0;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+    
+    textarea {
+        width: 100%;
+        max-width: 500px;
+        resize: vertical;
+    }
+    
+    select {
+        padding: 10px;
+        font-size: 16px;
+    }
+    
+    input[type="range"] {
+        width: 200px;
+        margin: 15px 0;
+    }
+    
+    input[type="submit"] {
+        background-color: rgba(255, 217, 0, 0.845);
+        color: grey;
+        padding: 12px 24px;
+        border: none;
+        border-radius: 4px;
+        font-size: 16px;
+        cursor: pointer;
+        margin-top: 20px;
+    }
+    
+    input[type="submit"]:hover {
+        background-color: rgba(255, 217, 0, 1);
+    }
+    #text{
+        display: none;
+    }
+
+    @media (max-width: 768px) {
+        /* Index page mobile */
+        header {
+            flex-direction: column;
+            height: auto;
+            padding: 10px;
+        }
+        
+        img {
+            width: 50%;
+            margin-bottom: 20px;
+        }
+        
+        #uno {
+            font-size: 250%;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        #botones {
+            flex-direction: column;
+            width: 90%;
+            padding-left: 0;
+            gap: 15px;
+            padding: 0 20px;
+        }
+        
+        button {
+            width: calc(100% - 40px);
+            height: 8vh;
+            font-size: 120%;
+            margin: 0 20px;
+        }
+        
+        .icon-home {
+            font-size: 250%;
+            margin-bottom: 15px;
+        }
+        
+        /* Galletas page mobile */
+        #dos {
+            padding: 15px;
+            font-size: 100%;
+        }
+        
+        form {
+            max-width: 100%;
+            padding: 10px;
+        }
+        
+        textarea {
+            width: 100%;
+            max-width: 100%;
+        }
+        
+        input, select {
+            width: 100%;
+            max-width: 300px;
+        }
+        
+        /* Sobremi page mobile - stack columns */
+        #tres {
+            flex-direction: column;
+            width: 100vw;
+        }
+        
+        .columnas-container {
+            flex-direction: column;
+        }
+        
+        #columna-izquierda, #columna-centro, #columna-derecha {
+            width: 100%;
+            padding: 15px;
+        }
+        
+        #texto-negro {
+            height: auto;
+            min-height: 150px;
+            margin: 10px 0;
+        }
+        
+        #vertical {
+            writing-mode: horizontal-tb;
+            transform: none;
+            font-size: 18px;
+            text-align: center;
+        }
+        
+        #imagen-section img {
+            width: 60%;
+            max-width: 200px;
+        }
+        
+        #text {
+            display: block;
+            text-align: center;
+        }
+    }
+    
+
+    
