@@ -292,6 +292,12 @@ button#galletas a{
             max-width: 300px;
         }
         
+        input[type="checkbox"], input[type="radio"] {
+            margin-right: 0.3em;
+            width: auto;
+            max-width: none;
+        }
+        
         /* Sobremi page mobile - stack columns */
         #tres {
             flex-direction: column;
@@ -328,6 +334,11 @@ button#galletas a{
         #text {
             display: block;
             text-align: center;
+        }
+        
+        /* Reduce spacing for checkboxes and radio buttons on mobile */
+        label[id="check"] {
+            gap: 0.30em;
         }
     }
     
