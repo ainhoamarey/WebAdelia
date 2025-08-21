@@ -1,46 +1,73 @@
-<!DOCTYPE html>
+<!DOCTYPE html> 
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="../styles/distintas.css">
-    <link rel="stylesheet" href="..//ejemplos/icomoon/style.css">
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Document</title> 
+    <link rel="stylesheet" href="../styles/distintas.css"> <!-- Hoja de estilos personalizada -->
+    <link rel="stylesheet" href="..//ejemplos/icomoon/style.css"> <!-- Iconos de icomoon -->
 </head>
+
+
 <header id="dos">
-    <p id="text"> Tu opinion nos importa y tiene premio </p>
-    <p id="text"> accede a los formularios</p>
-        <h2>Estudio de mercado paras <span id="amarillo"> galletas de coco</span></h2>
-        <form action="../php/distintas1.php" method="post">
-        <p id="azul">¿Que golosina te gustaria consumir y por qué?</p>
-        <label> <input type="checkbox" name="golosina" value="galletas"> Galletas </label><br>
-          <label><input type="checkbox" name="golosina" value="bombones"> Bombones</label><br>
-         <label> <input type="checkbox" name="golosina" value="snack"> Snack</label>
+    <!-- Texto introductorio -->
+    <p id="text"> Tu opinión nos importa y tiene premio </p>
+    <p id="text"> Accede a los formularios</p>
+
+    <!-- Título del formulario -->
+    <h2>Estudio de mercado para <span id="amarillo">galletas de coco</span></h2>
+
+    <!-- Formulario principal -->
+    <form action="../php/distintas1.php" method="post">
+        
+        <!-- Pregunta 1: selección múltiple con checkboxes -->
+        <p id="azul">¿Qué golosina te gustaría consumir y por qué?</p>
+        <label><input type="checkbox" name="golosina" value="galletas"> Galletas</label><br>
+        <label><input type="checkbox" name="golosina" value="bombones"> Bombones</label><br>
+        <label><input type="checkbox" name="golosina" value="snack"> Snack</label>
+        
+        <!-- Pregunta 2: campo de texto grande -->
         <p id="azul">¿Qué opina usted de las galletas como golosinas?</p>
         <textarea name="opinion" id="opinion" cols="60" rows="10"></textarea>
+        
+        <!-- Pregunta 3: lista desplegable -->
         <p id="azul">¿Qué sabor prefiere?</p>
         <select name="sabor" id="sabor">
-        <option value="chocolate">chocolate</option>
-        <option value="coco">coco</option>
-        <option value="vainilla">vainilla</option>
+            <option value="chocolate">Chocolate</option>
+            <option value="coco">Coco</option>
+            <option value="vainilla">Vainilla</option>
         </select>
-        <p id="azul"> ¿qué precio pondría si tuviera ingredientes de maxima calidad y ECO?</p>
-        <input type="range" min="0" max="6" step=“1”>
-        <p id="azul">¿Aceptaria ser catador de nuestras galletas</p>
-        <label id="check" for="si"><input type="radio" name="si_no" id="si" value="si">Sí</label>
-        <label id="check" for="no"><input type="radio" name="si_no" id="no" value="no">No</label>
-        <label for="correo">email<input type="email" name="email" id="email"  ></label>
-        <p id="azul"> ¿De que color le gustaria que fuese la caja?</p>
+        
+        <!-- Pregunta 4: deslizador de precio -->
+        <p id="azul">¿Qué precio pondría si tuviera ingredientes de máxima calidad y ECO?</p>
+        <input type="range" min="0" max="6" step="1">
+        
+        <!-- Pregunta 5: opción Sí/No -->
+        <p id="azul">¿Aceptaría ser catador de nuestras galletas?</p>
+        <label id="check" for="si"><input type="radio" name="si_no" id="si" value="si"> Sí</label>
+        <label id="check" for="no"><input type="radio" name="si_no" id="no" value="no"> No</label>
+        
+        <!-- Pregunta 6: campo de email -->
+        <label for="correo">Email 
+            <input type="email" name="email" id="email">
+        </label>
+        
+        <!-- Pregunta 7: selección de color -->
+        <p id="azul">¿De qué color le gustaría que fuese la caja?</p>
         <input type="color">
-        <label id="check" for="enviar"><input type="submit" value="Enviar">
+        
+        <!-- Botón de envío -->
+        <label id="check" for="enviar"><input type="submit" value="Enviar"></label>
     </form>
 </header>
+
 <body>
+    <!-- Menú de navegación -->
     <div id="botones">
-        <a href="../index.html"><span class="icon-home"></span></a>
+        <a href="../index.html"><span class="icon-home"></span></a> <!-- Icono de casa -->
         <button><a href="../index.html">INICIO</a></button>
         <button id="galletas"><a href="galletas.html">GALLETAS DE COCO</a></button>
         <button><a href="sobremi.html">SOBRE TI ...</a></button>
     </div>
 </body>
-</html>l
+</html>

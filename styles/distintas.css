@@ -1,94 +1,128 @@
+/* --------------------
+   Fuente personalizada
+---------------------*/
 @font-face {
     font-family: adelia;
     src: url(adelia.ttf);
 }
-*{
+
+/* Reset general */
+* {
     padding: 0;
     margin: 0;
 }
-header{
+
+/* --------------------
+   HEADER (estructura general)
+---------------------*/
+header {
     display: flex;
     justify-content: center;
     align-items: center;
     border: solid;
     width: 100%;
-    min-height: 100vh;
-    flex-direction: column;
+    min-height: 100vh; /* ocupa toda la altura de la ventana */
+    flex-direction: column; /* organiza los elementos en columna */
     padding: 20px;
     box-sizing: border-box;
 }
-#uno{
-font-family: adelia;
-font-size: 400%;
-font-weight: 400%;
 
+/* --------------------
+   Texto principal (id="uno")
+---------------------*/
+#uno {
+    font-family: adelia;  /* Usa la fuente personalizada */
+    font-size: 400%;      /* Muy grande */
+    font-weight: 400%;    /* ⚠️ Esto es incorrecto: debería ser 400 o bold */
 }
-img{
+
+/* --------------------
+   Imagen genérica
+---------------------*/
+img {
     width: 20%;
-    height: auto;
+    height: auto; /* mantiene proporción */
 }
-#botones{
+
+/* --------------------
+   Contenedor de botones de navegación
+---------------------*/
+#botones {
     margin-top: 2.5%;
     width: 80%;
     display: flex;
-    justify-content: center;
+    justify-content: space-around; /* reparte botones */
     align-items: center;
-    justify-content: space-around;
     padding-left: 10%;
     gap: 20px;
 }
-button{
-    background-color: rgba(255, 217, 0, 0.845);;
+
+/* --------------------
+   Botones
+---------------------*/
+button {
+    background-color: rgba(255, 217, 0, 0.845);
     width: 40%;
     height: 10vh;
-    justify-content: space-between;
     font-size: 200%;
 }
-.icon-home{
+
+/* Icono de inicio */
+.icon-home {
     color: black;
     text-decoration: none;
     font-size: 400%;
 }
-button a{
+
+/* Enlaces dentro de botones */
+button a {
     color: grey;
     text-decoration: none;
 }
-#galletas{
+
+/* Botón de Galletas destacado */
+#galletas {
     background-color: gray;
 }
-button#galletas a{
-    color: rgba(255, 217, 0, 0.845);;
-}
-#amarillo{
+button#galletas a {
     color: rgba(255, 217, 0, 0.845);
 }
-#dos{
+
+/* Colores de acento */
+#amarillo {
+    color: rgba(255, 217, 0, 0.845);
+}
+#azul {
+    color: rgb(0, 98, 255);
+}
+
+/* --------------------
+   Estilos para página galletas (#dos)
+---------------------*/
+#dos {
     font-size: 120%;
     padding: 30px;
     max-width: 800px;
     margin: 0 auto;
 }
-
 #dos h2 {
     text-align: center;
     margin-bottom: 20px;
 }
-#azul{
-    color: rgb(0, 98, 255);
 
-}
-#tres{
+/* --------------------
+   Sección contacto (#tres)
+---------------------*/
+#tres {
     display: flex;
     flex-direction: column;
     width: 100vw;
     min-height: 100vh;
     border: solid;
     padding: 0;
-    gap: 0;
     margin: 0;
     box-sizing: border-box;
 }
-
 #tres > h2 {
     font-size: 150%;
     text-align: center;
@@ -96,12 +130,15 @@ button#galletas a{
     margin: 0;
 }
 
+/* Layout en columnas */
 .columnas-container {
     display: flex;
     flex-direction: row;
     flex: 1;
 }
-#columna-izquierda{
+
+/* Columna izquierda (formulario) */
+#columna-izquierda {
     flex: 1;
     padding: 20px;
     display: flex;
@@ -110,7 +147,8 @@ button#galletas a{
     box-sizing: border-box;
 }
 
-#columna-centro{
+/* Columna central (texto vertical) */
+#columna-centro {
     flex: 1;
     display: flex;
     align-items: center;
@@ -119,7 +157,8 @@ button#galletas a{
     box-sizing: border-box;
 }
 
-#columna-derecha{
+/* Columna derecha (imagen y título) */
+#columna-derecha {
     flex: 1;
     display: flex;
     flex-direction: column;
@@ -129,7 +168,8 @@ button#galletas a{
     box-sizing: border-box;
 }
 
-#texto-negro{
+/* Texto en bloque negro */
+#texto-negro {
     background-color: white;
     color: white;
     padding: 30px;
@@ -138,9 +178,7 @@ button#galletas a{
     display: flex;
     align-items: center;
     justify-content: center;
-    box-sizing: border-box;
 }
-
 #texto-negro h2 {
     background-color: black;
     color: white;
@@ -148,7 +186,8 @@ button#galletas a{
     margin: 0;
 }
 
-#imagen-section{
+/* Imagen con título en columna derecha */
+#imagen-section {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -157,190 +196,174 @@ button#galletas a{
     height: 100%;
 }
 
-#caja3{
-    margin-left: auto;
+/* Texto en vertical */
+#vertical {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin: 0;
 }
-    #vertical{
-        writing-mode:vertical-rl;
-        transform: rotate(180deg);
-        font-size: 24px;
-        font-weight: bold;
+
+/* --------------------
+   Formularios
+---------------------*/
+label {
+    display: block;
+    margin-bottom: 15px;
+    padding: 8px 0;
+}
+/* Para check y radio con texto al lado */
+label[id="check"] {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+label[id="check"] input {
+    margin: 0;
+}
+
+/* Formulario centrado */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Inputs y selects */
+input, select, textarea {
+    margin: 10px 0;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+textarea {
+    width: 100%;
+    max-width: 500px;
+    resize: vertical;
+}
+select {
+    padding: 10px;
+    font-size: 16px;
+}
+input[type="range"] {
+    width: 200px;
+    margin: 15px 0;
+}
+
+/* Botón enviar */
+input[type="submit"] {
+    background-color: rgba(255, 217, 0, 0.845);
+    color: grey;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+input[type="submit"]:hover {
+    background-color: rgba(255, 217, 0, 1);
+}
+
+/* Texto oculto */
+#text {
+    display: none;
+}
+
+/* --------------------
+   RESPONSIVE (pantallas < 768px)
+---------------------*/
+@media (max-width: 768px) {
+    /* Header responsive */
+    header {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+    img {
+        width: 50%;
+        margin-bottom: 20px;
+    }
+    #uno {
+        font-size: 250%;
         text-align: center;
-        margin: 0;
+        margin-bottom: 20px;
     }
-    label{
-        display: block;
+    #botones {
+        flex-direction: column;
+        width: 90%;
+        padding-left: 0;
+        gap: 15px;
+        padding: 0 20px;
+    }
+    button {
+        width: calc(100% - 40px);
+        height: 8vh;
+        font-size: 120%;
+        margin: 0 20px;
+    }
+    .icon-home {
+        font-size: 250%;
         margin-bottom: 15px;
-        padding: 8px 0;
     }
-    
-    label[id="check"] {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        margin-bottom: 10px;
+
+    /* Galletas page responsive */
+    #dos {
+        padding: 15px;
+        font-size: 100%;
     }
-    
-    label[id="check"] input {
-        margin: 0;
-    }
-    
     form {
-        max-width: 600px;
-        margin: 0 auto;
-        padding: 20px;
+        max-width: 100%;
+        padding: 10px;
     }
-    
-    input, select, textarea {
-        margin: 10px 0;
-        padding: 8px;
-        border: 1px solid #ccc;
-        border-radius: 4px;
-    }
-    
     textarea {
         width: 100%;
-        max-width: 500px;
-        resize: vertical;
+        max-width: 100%;
     }
-    
-    select {
-        padding: 10px;
-        font-size: 16px;
+    input, select {
+        width: 100%;
+        max-width: 300px;
     }
-    
-    input[type="range"] {
-        width: 200px;
-        margin: 15px 0;
-    }
-    
-    input[type="submit"] {
-        background-color: rgba(255, 217, 0, 0.845);
-        color: grey;
-        padding: 12px 24px;
-        border: none;
-        border-radius: 4px;
-        font-size: 16px;
-        cursor: pointer;
-        margin-top: 20px;
-    }
-    
-    input[type="submit"]:hover {
-        background-color: rgba(255, 217, 0, 1);
-    }
-    #text{
-        display: none;
+    input[type="checkbox"], input[type="radio"] {
+        margin-right: 0.3em;
+        width: auto;
     }
 
-    @media (max-width: 768px) {
-        /* Index page mobile */
-        header {
-            flex-direction: column;
-            height: auto;
-            padding: 10px;
-        }
-        
-        img {
-            width: 50%;
-            margin-bottom: 20px;
-        }
-        
-        #uno {
-            font-size: 250%;
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        
-        #botones {
-            flex-direction: column;
-            width: 90%;
-            padding-left: 0;
-            gap: 15px;
-            padding: 0 20px;
-        }
-        
-        button {
-            width: calc(100% - 40px);
-            height: 8vh;
-            font-size: 120%;
-            margin: 0 20px;
-        }
-        
-        .icon-home {
-            font-size: 250%;
-            margin-bottom: 15px;
-        }
-        
-        /* Galletas page mobile */
-        #dos {
-            padding: 15px;
-            font-size: 100%;
-        }
-        
-        form {
-            max-width: 100%;
-            padding: 10px;
-        }
-        
-        textarea {
-            width: 100%;
-            max-width: 100%;
-        }
-        
-        input, select {
-            width: 100%;
-            max-width: 300px;
-        }
-        
-        input[type="checkbox"], input[type="radio"] {
-            margin-right: 0.3em;
-            width: auto;
-            max-width: none;
-        }
-        
-        /* Sobremi page mobile - stack columns */
-        #tres {
-            flex-direction: column;
-            width: 100vw;
-        }
-        
-        .columnas-container {
-            flex-direction: column;
-        }
-        
-        #columna-izquierda, #columna-centro, #columna-derecha {
-            width: 100%;
-            padding: 15px;
-        }
-        
-        #texto-negro {
-            height: auto;
-            min-height: 150px;
-            margin: 10px 0;
-        }
-        
-        #vertical {
-            writing-mode: horizontal-tb;
-            transform: none;
-            font-size: 18px;
-            text-align: center;
-        }
-        
-        #imagen-section img {
-            width: 60%;
-            max-width: 200px;
-        }
-        
-        #text {
-            display: block;
-            text-align: center;
-        }
-        
-        /* Reduce spacing for checkboxes and radio buttons on mobile */
-        label[id="check"] {
-            gap: 0.30em;
-        }
+    /* Contacto responsive */
+    #tres {
+        flex-direction: column;
+        width: 100vw;
     }
-    
-
-    
+    .columnas-container {
+        flex-direction: column;
+    }
+    #columna-izquierda, #columna-centro, #columna-derecha {
+        width: 100%;
+        padding: 15px;
+    }
+    #texto-negro {
+        height: auto;
+        min-height: 150px;
+        margin: 10px 0;
+    }
+    #vertical {
+        writing-mode: horizontal-tb;
+        transform: none;
+        font-size: 18px;
+        text-align: center;
+    }
+    #imagen-section img {
+        width: 60%;
+        max-width: 200px;
+    }
+    #text {
+        display: block;
+        text-align: center;
+    }
+    label[id="check"] {
+        gap: 0.30em; /* menos espacio en móvil */
+    }
+}

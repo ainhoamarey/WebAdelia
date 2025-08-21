@@ -1,33 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
     <title>Document</title>
-    <link rel="stylesheet" href="../styles/distintas.css">
-    <link rel="stylesheet" href="..//ejemplos/icomoon/style.css">
+    
+    <!-- Estilos externos -->
+    <link rel="stylesheet" href="../styles/distintas.css"> <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="../ejemplos/icomoon/style.css"> <!-- Iconos icomoon (⚠️ aquí corrigí el doble //) -->
 </head>
+
 <header id="tres">
     <h2>Contacto</h2>
+
+    <!-- Contenedor principal con 3 columnas -->
     <div class="columnas-container">
+        
+        <!-- Columna izquierda: formulario de contacto -->
         <div id="columna-izquierda">
             <form action="../php/distintas2.php" method="post">
-                <label for="nombre"><input type="text" name="nombre" id="nombre" placeholder="nombre" ></label>
-                <label for="edad"><input type="text" name="edad" id="edad" placeholder="Edad" > </label>
-                <label for="localidad"><input type="text" name="localidad" id="localidad" placeholder="Localidad" > </label>
-                <label for="provincia"><input type="text" name="provincia" id="provincia" placeholder="Provincia" > </label>
-                <label id="check" for="privacidad"><input type="radio" name="privacidad" id="privacidad" required>Acepto las politicas de <span id="azul"> privacidad</span></label>
-                <label id="check" for="deseo"><input type="checkbox" name="si" id="si">Deseo que me tengan informado para otros lanzamientos</label>
-                <label id="check" for="enviar"><input type="submit" value="Enviar">
+                <!-- Campos de texto -->
+                <label for="nombre">
+                    <input type="text" name="nombre" id="nombre" placeholder="Nombre">
+                </label>
+                <label for="edad">
+                    <input type="text" name="edad" id="edad" placeholder="Edad">
+                </label>
+                <label for="localidad">
+                    <input type="text" name="localidad" id="localidad" placeholder="Localidad">
+                </label>
+                <label for="provincia">
+                    <input type="text" name="provincia" id="provincia" placeholder="Provincia">
+                </label>
+                
+                <!-- Política de privacidad (radio obligatorio) -->
+                <label id="check" for="privacidad">
+                    <input type="radio" name="privacidad" id="privacidad" required>
+                    Acepto las políticas de <span id="azul">privacidad</span>
+                </label>
+                
+                <!-- Opción de recibir información (checkbox) -->
+                <label id="check" for="deseo">
+                    <input type="checkbox" name="si" id="si">
+                    Deseo que me tengan informado para otros lanzamientos
+                </label>
+                
+                <!-- Botón de envío -->
+                <label id="check" for="enviar">
+                    <input type="submit" value="Enviar">
+                </label>
             </form>
         </div>
         
+        <!-- Columna central: mensaje motivacional -->
         <div id="columna-centro">
             <div id="texto-negro">
                 <h2 id="vertical">TRABAJAMOS PARA HACERTE SENTIR BIEN</h2>
             </div>
         </div>
         
+        <!-- Columna derecha: imagen + título -->
         <div id="columna-derecha">
             <div id="imagen-section">
                 <img src="../imagenes/dibujo.jpg" alt="">
@@ -36,7 +68,9 @@
         </div>
     </div>
 </header>
+
 <body>
+    <!-- Menú de navegación -->
     <div id="botones">
         <a href="../index.html"><span class="icon-home"></span></a>
         <button><a href="../index.html">INICIO</a></button>
